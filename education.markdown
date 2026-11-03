@@ -36,6 +36,8 @@ My thesis involves designing machine learning models to understand cancer hetero
 - [Temerty Faculty of Medicine Entrance Scholarship](https://rhse.temertymedicine.utoronto.ca/temerty-graduate-entrance-scholarships-0) (2023)
 
 #### Conference Talks and Presentations
+- University of Toronto Medical Biophysics Graduate Student Seminar (2026)
+    - *Title:* PASTA: A suite of recipes for understanding temporal cell death mechanisms with machine learning
 - Tokyo-Toronto MedTech Innovation Symposium (2026)
     - *Title:* Longitudinal whole transcriptomic profiling of live-cells using machine learning
 - 2026 Conference on Intelligent Systems for Molecular Biology (ISMB2026)
